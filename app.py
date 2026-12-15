@@ -369,7 +369,7 @@ with tab_met:
     tabla = METRICAS.copy()
     tabla.index.name = "Modelo / enfoque"
     st.dataframe(tabla.style.format({"MAE": "{:.1f}", "RMSE": "{:.1f}", "MAPE (%)": "{:.2f}", "R2": "{:.3f}"})
-                 .highlight_min(subset=["MAE", "RMSE", "MAPE (%)"], color="#c6efce")
+                 .highlight_min(subset=["MAE", "RMSE", "MAPE (%)"], props="background-color: #c6efce; color: #1a1a1a; font-weight: bold")
                  .apply(lambda r: ["font-weight: bold" if r.name == MODELO else "" for _ in r], axis=1),
                  width="stretch", height=36 * (len(tabla) + 1) + 3)
 
