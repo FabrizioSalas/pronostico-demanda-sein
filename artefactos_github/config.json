@@ -1,0 +1,127 @@
+{
+  "lookback": 168,
+  "horizonte": 24,
+  "fecha_inicio": "2016-01-01 00:00:00",
+  "fecha_fin": "2026-12-13 23:00:00",
+  "corte_validacion": "2023-12-19 19:00:00",
+  "corte_prueba": "2025-06-16 21:00:00",
+  "unidades": "MW",
+  "frecuencia": "horaria",
+  "modelo_recomendado": "MLP / multivariado",
+  "modelos": {
+    "GRU / multivariado": {
+      "archivo": "final_multivariado_GRU.keras",
+      "arquitectura": "GRU",
+      "enfoque": "multivariado",
+      "objetivo": "nivel",
+      "columnas_entrada": [
+        "demanda_esc",
+        "temp_esc",
+        "feriado",
+        "hora_sin",
+        "hora_cos",
+        "dia_sin",
+        "dia_cos"
+      ],
+      "MAE_val_MW": 120.0
+    },
+    "LSTM / multivariado": {
+      "archivo": "final_multivariado_LSTM.keras",
+      "arquitectura": "LSTM",
+      "enfoque": "multivariado",
+      "objetivo": "diferencia",
+      "columnas_entrada": [
+        "dif_esc",
+        "temp_esc",
+        "feriado",
+        "hora_sin",
+        "hora_cos",
+        "dia_sin",
+        "dia_cos"
+      ],
+      "MAE_val_MW": 124.0
+    },
+    "MLP / multivariado": {
+      "archivo": "final_multivariado_MLP.keras",
+      "arquitectura": "MLP",
+      "enfoque": "multivariado",
+      "objetivo": "diferencia",
+      "columnas_entrada": [
+        "dif_esc",
+        "temp_esc",
+        "feriado",
+        "hora_sin",
+        "hora_cos",
+        "dia_sin",
+        "dia_cos"
+      ],
+      "MAE_val_MW": 111.7
+    },
+    "RNN / multivariado": {
+      "archivo": "final_multivariado_RNN.keras",
+      "arquitectura": "RNN",
+      "enfoque": "multivariado",
+      "objetivo": "diferencia",
+      "columnas_entrada": [
+        "dif_esc",
+        "temp_esc",
+        "feriado",
+        "hora_sin",
+        "hora_cos",
+        "dia_sin",
+        "dia_cos"
+      ],
+      "MAE_val_MW": 123.8
+    },
+    "GRU / univariado": {
+      "archivo": "final_univariado_GRU.keras",
+      "arquitectura": "GRU",
+      "enfoque": "univariado",
+      "objetivo": "diferencia",
+      "columnas_entrada": [
+        "dif_esc"
+      ],
+      "MAE_val_MW": 124.6
+    },
+    "LSTM / univariado": {
+      "archivo": "final_univariado_LSTM.keras",
+      "arquitectura": "LSTM",
+      "enfoque": "univariado",
+      "objetivo": "diferencia",
+      "columnas_entrada": [
+        "dif_esc"
+      ],
+      "MAE_val_MW": 123.4
+    },
+    "MLP / univariado": {
+      "archivo": "final_univariado_MLP.keras",
+      "arquitectura": "MLP",
+      "enfoque": "univariado",
+      "objetivo": "diferencia",
+      "columnas_entrada": [
+        "dif_esc"
+      ],
+      "MAE_val_MW": 118.0
+    },
+    "RNN / univariado": {
+      "archivo": "final_univariado_RNN.keras",
+      "arquitectura": "RNN",
+      "enfoque": "univariado",
+      "objetivo": "diferencia",
+      "columnas_entrada": [
+        "dif_esc"
+      ],
+      "MAE_val_MW": 126.8
+    }
+  },
+  "objetivos": {
+    "nivel": "la red predice la demanda escalada (escalador_demanda.joblib)",
+    "diferencia": "la red predice y(t+h) - y(t+h-168) escalada (escalador_diferencia.joblib); el pronóstico en MW es y(t+h-168) + diferencia"
+  },
+  "supuesto_predictores": "La temperatura y el calendario entran solo con valores pasados (las 168 h previas); no se requieren predictores futuros.",
+  "fuentes": {
+    "demanda": "COES - Portal de indicadores, Demanda (www.coes.org.pe)",
+    "temperatura": "Open-Meteo Historical Weather API, reanálisis ERA5 (ECMWF/Copernicus)",
+    "feriados": "Librería holidays (Perú)"
+  }
+}

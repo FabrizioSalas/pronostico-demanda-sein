@@ -1,0 +1,33 @@
+enfoque,arquitectura,objetivo,config,clave,capas_unidades,dropout,lr,epocas,mejor_epoca,parametros,MAE_val_MW,segundos
+univariado,MLP,nivel,A,univariado_nivel_MLP_A,"[128, 64]",0.1,0.001,22,14,31448,132.1,24.3
+univariado,MLP,nivel,B,univariado_nivel_MLP_B,"[256, 128]",0.2,0.0005,23,15,79256,134.9,22.7
+univariado,RNN,nivel,A,univariado_nivel_RNN_A,[64],0.0,0.001,28,20,5784,172.6,584.2
+univariado,RNN,nivel,B,univariado_nivel_RNN_B,"[64, 32]",0.1,0.0005,38,30,8120,160.4,1904.5
+univariado,LSTM,nivel,A,univariado_nivel_LSTM_A,[64],0.0,0.001,39,31,18456,135.7,92.8
+univariado,LSTM,nivel,B,univariado_nivel_LSTM_B,"[64, 32]",0.1,0.0005,44,36,30104,147.3,181.3
+univariado,GRU,nivel,A,univariado_nivel_GRU_A,[64],0.0,0.001,48,40,14424,137.4,113.9
+univariado,GRU,nivel,B,univariado_nivel_GRU_B,"[64, 32]",0.1,0.0005,60,60,23064,140.2,234.1
+univariado,MLP,diferencia,A,univariado_diferencia_MLP_A,"[128, 64]",0.1,0.001,28,20,31448,118.0,27.8
+univariado,MLP,diferencia,B,univariado_diferencia_MLP_B,"[256, 128]",0.2,0.0005,22,14,79256,119.4,22.3
+univariado,RNN,diferencia,A,univariado_diferencia_RNN_A,[64],0.0,0.001,9,1,5784,126.8,195.3
+univariado,RNN,diferencia,B,univariado_diferencia_RNN_B,"[64, 32]",0.1,0.0005,19,11,8120,127.8,962.2
+univariado,LSTM,diferencia,A,univariado_diferencia_LSTM_A,[64],0.0,0.001,19,11,18456,125.0,44.4
+univariado,LSTM,diferencia,B,univariado_diferencia_LSTM_B,"[64, 32]",0.1,0.0005,9,1,30104,123.4,37.3
+univariado,GRU,diferencia,A,univariado_diferencia_GRU_A,[64],0.0,0.001,9,1,14424,124.7,23.3
+univariado,GRU,diferencia,B,univariado_diferencia_GRU_B,"[64, 32]",0.1,0.0005,9,1,23064,124.6,38.2
+multivariado,MLP,nivel,A,multivariado_nivel_MLP_A,"[128, 64]",0.1,0.001,36,28,160472,126.3,36.8
+multivariado,MLP,nivel,B,multivariado_nivel_MLP_B,"[256, 128]",0.2,0.0005,22,14,337304,126.1,22.9
+multivariado,RNN,nivel,A,multivariado_nivel_RNN_A,[64],0.0,0.001,48,40,6168,124.1,1044.5
+multivariado,RNN,nivel,B,multivariado_nivel_RNN_B,"[64, 32]",0.1,0.0005,60,59,8504,143.4,3077.4
+multivariado,LSTM,nivel,A,multivariado_nivel_LSTM_A,[64],0.0,0.001,23,15,19992,132.4,56.9
+multivariado,LSTM,nivel,B,multivariado_nivel_LSTM_B,"[64, 32]",0.1,0.0005,34,26,31640,128.8,140.3
+multivariado,GRU,nivel,A,multivariado_nivel_GRU_A,[64],0.0,0.001,50,42,15576,120.0,115.9
+multivariado,GRU,nivel,B,multivariado_nivel_GRU_B,"[64, 32]",0.1,0.0005,49,41,24216,125.0,191.7
+multivariado,MLP,diferencia,A,multivariado_diferencia_MLP_A,"[128, 64]",0.1,0.001,20,12,160472,112.4,21.1
+multivariado,MLP,diferencia,B,multivariado_diferencia_MLP_B,"[256, 128]",0.2,0.0005,28,20,337304,111.7,28.5
+multivariado,RNN,diferencia,A,multivariado_diferencia_RNN_A,[64],0.0,0.001,41,33,6168,123.8,882.7
+multivariado,RNN,diferencia,B,multivariado_diferencia_RNN_B,"[64, 32]",0.1,0.0005,32,24,8504,126.6,1623.8
+multivariado,LSTM,diferencia,A,multivariado_diferencia_LSTM_A,[64],0.0,0.001,11,3,19992,124.2,27.0
+multivariado,LSTM,diferencia,B,multivariado_diferencia_LSTM_B,"[64, 32]",0.1,0.0005,20,12,31640,124.0,82.3
+multivariado,GRU,diferencia,A,multivariado_diferencia_GRU_A,[64],0.0,0.001,16,8,15576,124.8,38.1
+multivariado,GRU,diferencia,B,multivariado_diferencia_GRU_B,"[64, 32]",0.1,0.0005,28,20,24216,122.5,115.0
