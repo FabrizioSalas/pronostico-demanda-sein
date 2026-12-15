@@ -73,6 +73,3 @@ La app se abre en `http://localhost:8501` y lee la carpeta `artefactos/`, que de
 
 **Supuesto sobre los predictores:** los modelos usan solo las 168 horas anteriores al origen del pronóstico. No necesitan valores futuros de temperatura ni de otras variables.
 
-## Uso de IA generativa
-
-_(Completar: indicar cómo se usó y confirmar que el grupo revisó y comprende el código y los resultados.)_
