@@ -15,7 +15,7 @@ Proyecto final de Ciencia de Datos I (UNALM). Se pronostica la **demanda horaria
 ├── data/
 │   ├── coes/                       # exportaciones del portal del COES (ver "Datos")
 │   └── temperatura_lima.csv        # se descarga sola al ejecutar el cuaderno
-└── artefactos/                     # lo genera el cuaderno
+└── artefactos_github/                     # lo genera el cuaderno
     ├── config.json                 # lookback, horizonte, cortes, modelos y su objetivo
     ├── escalador_demanda.joblib
     ├── escalador_diferencia.joblib
