@@ -1,5 +1,6 @@
 # Pronóstico de la demanda eléctrica del SEIN con redes neuronales
 App: https://pronostico-demanda-sein-hg6p7xjahb3zrfrjfhu8ni.streamlit.app/
+link video presentación: https://drive.google.com/file/d/1UJFCmNfPCQJou8NUj10mSs5CNYb1pOuu/view?usp=sharing
 
 Proyecto final de Ciencia de Datos I (UNALM). Se pronostica la **demanda horaria del Sistema Eléctrico Interconectado Nacional (SEIN), en MW, para las próximas 24 horas**. Se comparan ocho modelos (MLP, RNN, LSTM y GRU, cada uno en enfoque univariado y multivariado) contra referencias simples y contra el pronóstico oficial del COES.
 
